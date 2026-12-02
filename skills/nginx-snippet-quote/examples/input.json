@@ -1,0 +1,6 @@
+{
+  "page": "proxy_pass http://api:8080;",
+  "line": "proxy_pass http://api:8080;",
+  "anchor": "proxy",
+  "draft": "The rule is proxy_pass http://api:8080; for the api."
+}
